@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Publications by members of the Water and Environment Research Group at Brock University.">
+  <meta name="theme-color" content="#143d48">
+  <title>Publications | Water &amp; Environment Research Group | Brock University</title>
+  <style>
+    /* DESIGN TOKENS: Change these colours to customize the whole page. */
+    :root { --paper:#f7f7f2; --white:#fff; --ink:#102b30; --muted:#33484c; --blue:#143d48; --green:#e5ece3; --line:#d7dfd9; --width:1180px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:110px; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:1.65; }
+    a { color:inherit; text-underline-offset:5px; }
+    a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #b06927; outline-offset:5px; }
+    img { display:block; width:100%; }
+    button { font:inherit; }
+    h1,h2,h3,p { margin-top:0; }
+    h1,h2,h3 { line-height:1.15; }
+    h1,h2 { font-family:Georgia,'Times New Roman',serif; font-weight:400; }
+    h1 { font-size:clamp(2.7rem,5.2vw,4.8rem); letter-spacing:-.045em; margin-bottom:26px; }
+    h2 { font-size:clamp(2rem,3.5vw,3.1rem); letter-spacing:-.035em; margin-bottom:24px; }
+    h3 { font-size:1.28rem; font-weight:600; }
+    .container { width:min(var(--width),calc(100% - 72px)); margin:auto; }
+    .eyebrow { font-size:.75rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin-bottom:18px; }
+    .skip { position:absolute; top:-80px; left:20px; padding:10px 18px; background:var(--white); z-index:10; }
+    .skip:focus { top:10px; }
+    .site-header { position:fixed; top:0; left:0; width:100%; z-index:9; background:rgba(247,247,242,.76); border-bottom:1px solid rgba(215,223,217,.5); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+    .header-inner { min-height:100px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { text-decoration:none; display:flex; align-items:center; gap:14px; }
+    .brand-mark { width:56px; height:56px; object-fit:contain; flex-shrink:0; }
+    .brand-name { display:block; font-size:1rem; font-weight:700; line-height:1.3; }
+    .brand-affiliation { display:block; color:var(--muted); font-size:.75rem; margin-top:5px; }
+    .nav { display:flex; gap:25px; align-items:center; }
+    .nav a { text-decoration:none; font-size:.88rem; padding:8px 0; }
+    .nav a:hover { text-decoration:underline; }
+    .menu-toggle { display:none; border:1px solid var(--line); padding:9px 14px; background:transparent; border-radius:3px; cursor:pointer; }
+    .actions { display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-top:30px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; gap:14px; padding:13px 20px; background:var(--blue); color:var(--white); text-decoration:none; border-radius:3px; font-size:.9rem; font-weight:600; transition:background .15s; }
+    .button:hover { background:#245765; }
+    .text-link { font-size:.9rem; font-weight:600; }
+    .intro { padding:58px 0; background:var(--green); }
+    .intro-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:80px; align-items:start; }
+    .intro h2 { font-size:clamp(1.9rem,3vw,2.5rem); margin-bottom:0; }
+    .intro p:last-child { margin-bottom:0; }
+    .section { padding:85px 0; }
+    .section-heading { display:flex; justify-content:space-between; align-items:end; gap:30px; margin-bottom:38px; }
+    .section-heading h2 { margin-bottom:0; }
+    .section-description { color:var(--muted); max-width:400px; margin-bottom:0; }
+    .research-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+    /* Replace each card's image URL independently when the research photos are ready. */
+    .research-card:nth-child(1) { --research-image:url('IMG_8007.jpg'); }
+    .research-card:nth-child(2) { --research-image:url('burn.jpg'); }
+    .research-card:nth-child(3) { --research-image:url('core.jpeg'); }
+    .research-card { display:flex; flex-direction:column; border-top:2px solid var(--blue); padding:28px; border-radius:4px; overflow:hidden; background:linear-gradient(180deg,rgba(247,247,242,.78),rgba(247,247,242,.60)),var(--research-image) center / cover no-repeat; }
+    .research-card .text-link { margin-top:auto; }
+    .research-card .number { display:block; color:var(--ink); font-size:.8rem; margin-bottom:27px; }
+    .research-card p { color:var(--ink); font-size:.95rem; margin-bottom:24px; }
+    .methods { display:flex; flex-wrap:wrap; gap:10px 25px; margin-top:40px; padding-top:24px; border-top:1px solid var(--line); font-size:.85rem; color:var(--muted); }
+    .methods strong { color:var(--ink); }
+    .people { border-top:1px solid var(--line); }
+    .people-grid { display:grid; grid-template-columns:.8fr 1.2fr; gap:80px; align-items:start; }
+    .people-copy p { color:var(--muted); }
+    .people-list { list-style:none; padding:0; margin:0; }
+    .people-list li { border-bottom:1px solid var(--line); }
+    .people-list li:first-child { border-top:1px solid var(--line); }
+    .people-list a { padding:20px 0; display:flex; justify-content:space-between; align-items:center; gap:20px; text-decoration:none; }
+    .people-list a:hover strong { text-decoration:underline; text-underline-offset:5px; }
+    .people-list strong { font-size:1.1rem; font-weight:600; display:block; }
+    .people-list small { display:block; color:var(--muted); font-size:.83rem; margin-top:4px; }
+    .publication { background:var(--white); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .publication-grid { display:grid; grid-template-columns:.75fr 1.25fr; gap:80px; }
+    .publication h3 { font-family:Georgia,'Times New Roman',serif; font-size:1.65rem; font-weight:400; line-height:1.35; }
+    .publication .citation { color:var(--muted); font-size:.9rem; }
+    .join { background:var(--blue); color:var(--white); padding:64px 0; }
+    .join-inner { display:flex; align-items:center; justify-content:space-between; gap:40px; }
+    .join h2 { margin-bottom:15px; }
+    .join p { color:#d4e2e4; max-width:600px; margin-bottom:0; }
+    .join .button { background:var(--white); color:var(--blue); flex-shrink:0; }
+    .join .button:hover { background:var(--green); }
+    .footer { padding:45px 0 24px; }
+    .footer-top { display:flex; justify-content:space-between; gap:40px; margin-bottom:35px; }
+    .footer-title { font-weight:600; margin-bottom:8px; }
+    .footer p { color:var(--muted); font-size:.85rem; }
+    .footer-links { display:flex; flex-wrap:wrap; gap:15px 24px; max-width:470px; font-size:.85rem; }
+    .footer-bottom { padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.75rem; }
+    @media(max-width:1000px) { .nav { gap:15px; } .intro-grid,.people-grid,.publication-grid { gap:45px; } }
+    @media(max-width:820px) {
+      .container { width:calc(100% - 40px); }
+      .header-inner { min-height:86px; flex-wrap:wrap; padding:18px 0; }
+      .nav { width:100%; flex-wrap:wrap; gap:10px 22px; padding:10px 0; }
+      .js .menu-toggle { display:block; }
+      .js .nav:not(.is-open) { display:none; }
+      .intro-grid,.people-grid,.publication-grid { grid-template-columns:1fr; gap:25px; }
+      .research-grid { grid-template-columns:1fr; gap:35px; }
+      .research-card .number { margin-bottom:14px; }
+      .section { padding:55px 0; }
+      .section-heading { display:block; }
+      .section-description { margin-top:20px; }
+      .join-inner,.footer-top { flex-direction:column; align-items:start; }
+      .intro { padding:40px 0; }
+    }
+    @media(max-width:420px) { .brand-name { font-size:.88rem; } .brand-mark { width:42px; height:42px; } .brand { gap:10px; } .menu-toggle { padding:7px 10px; font-size:.85rem; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none!important; } }
+    .nav a[aria-current="page"] { text-decoration:underline; font-weight:700; }
+    .content-container { max-width:960px; }
+    .page-heading { padding:165px 0 32px; }
+    .page-heading h1 { font-size:clamp(2.2rem,4vw,3.5rem); margin-bottom:0; }
+    .projects-section { padding:0 0 72px; }
+    .project-entry { display:flex; align-items:flex-start; gap:36px; padding:32px 0; }
+    .project-entry + .project-entry { border-top:1px solid var(--line); }
+    .project-copy { flex:1; min-width:0; }
+    .project-copy h2 { font-size:clamp(1.5rem,2.5vw,2rem); margin-bottom:16px; }
+    .project-copy p:last-child { color:var(--muted); margin-bottom:0; }
+    .project-media { flex:0 0 30%; max-width:280px; margin:0; }
+    .project-media img { height:auto; }
+    @media(max-width:820px) {
+      .page-heading { padding:130px 0 24px; }
+      .projects-section { padding-bottom:48px; }
+      .project-entry { flex-direction:column; gap:24px; padding:28px 0; }
+      .project-media { flex:auto; width:100%; }
+    }
+    .publications-section { padding:0 0 72px; }
+    .publication-alert { padding:0 0 32px; border-bottom:1px solid var(--line); margin-bottom:40px; }
+    .publication-alert h2 { font-family:Arial,Helvetica,sans-serif; font-size:1rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; margin-bottom:16px; }
+    .publication-alert p { margin-bottom:0; }
+    .publications-heading { font-size:2rem; margin-bottom:8px; }
+    .publication-list { margin:0; padding-left:2.5em; }
+    .publication-list li { padding:24px 0 24px 12px; }
+    .publication-list li + li { border-top:1px solid var(--line); }
+    .publication-list li::marker { color:var(--muted); font-size:.9rem; }
+    .publication-list p { margin-bottom:12px; }
+    .publication-list p:last-child { margin-bottom:0; }
+    .publications-section a { overflow-wrap:anywhere; }
+    @media(max-width:820px) {
+      .publications-section { padding-bottom:48px; }
+      .publication-list { padding-left:2em; }
+      .publication-list li { padding-left:6px; }
+    }
+    .nav-more { position:relative; }
+    .nav-more summary { display:flex; align-items:center; gap:7px; padding:8px 0; font-size:.88rem; cursor:pointer; list-style:none; }
+    .nav-more summary::-webkit-details-marker { display:none; }
+    .nav-more summary:hover { text-decoration:underline; text-underline-offset:5px; }
+    .nav-dropdown { position:absolute; top:100%; right:0; width:250px; max-width:calc(100vw - 40px); padding:8px; background:var(--paper); border:1px solid var(--line); border-radius:3px; box-shadow:0 8px 24px rgba(16,43,48,.12); }
+    .nav .nav-dropdown a { display:block; padding:10px 12px; }
+    .nav .nav-dropdown a:hover { background:var(--green); }
+    @media(max-width:820px) { .nav-dropdown { right:auto; left:0; } }
+  </style>
+  <link rel="stylesheet" href="site-navigation.css">
+  <script src="site-navigation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Water and Environment Research Group home">
+        <img class="brand-mark" src="logo.png" alt="" width="56" height="56">
+        <span><span class="brand-name">Water &amp; Environment<br>Research Group</span><span class="brand-affiliation">Brock University</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <!-- Existing-site links can be changed to local pages as you build them. -->
+      <nav id="navigation" class="nav" aria-label="Main navigation">
+        <a href="about.html">About</a><a href="research.html">Research</a><a href="people.html">People</a>
+        <a href="publications.html" aria-current="page">Publications</a>
+        <details class="nav-more">
+          <summary>More</summary>
+          <div class="nav-dropdown">
+            <a href="facilities.html">Equipment &amp; Facilities</a>
+            <a href="protocols.html">Lab Protocols &amp; Data</a>
+            <button class="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+              <span>Dark mode</span>
+              <span class="theme-switch-track" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1a9 9 0 1 0 10.3 10.3Z"/></svg>
+              </span>
+            </button>
+          </div>
+        </details>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-heading" aria-labelledby="publications-page-title">
+      <div class="container content-container">
+        <h1 id="publications-page-title">Publications by Lab Members</h1>
+      </div>
+    </section>
+    <section class="publications-section" aria-labelledby="publications-heading">
+      <div class="container content-container">
+        <section class="publication-alert" aria-labelledby="publication-alert-title">
+          <h2 id="publication-alert-title">NEW PUBLICATION ALERT!</h2>
+            <p>Turner KW, S Gagnon, M Pearce, D Chiasson, P Roy-Léveillée, B Thorne. 2023. Measurements of thaw front depth, surface organic layer thickness, soil moisture content and water table depth in Old Crow Flats, Yukon, Canada. Nordicana D. <a href="https://doi.org/10.5885/45819ce-c45a35328d1e48a4">https://doi.org/10.5885/45819ce-c45a35328d1e48a4</a>.</p>
+        </section>
+        <h2 id="publications-heading" class="publications-heading">Publications</h2>
+        <!-- Add new publications at the top and update the reversed list's start value. -->
+        <ol class="publication-list" reversed start="82">
+          <li id="publication-82" value="82">
+            <p>Turner KW, S Gagnon, M Pearce, D Chiasson, P Roy-Léveillée, B Thorne. 2023. Measurements of thaw front depth, surface organic layer thickness, soil moisture content and water table depth in Old Crow Flats, Yukon, Canada. Nordicana D. <a href="https://doi.org/10.5885/45819ce-c45a35328d1e48a4">https://doi.org/10.5885/45819ce-c45a35328d1e48a4</a>.</p>
+          </li>
+          <li id="publication-81" value="81">
+            <p>Foster AC, JA Wang, GV Frost, SJ Davidson, E Hoy, KW Turner, O Sonentag, H Epstein, LT Berner, AH Armstrong, M Kang, BM Rogers, E Campbell, KR Miner, KM Orndahl, L Bourgeau-Chavez, D Lutz, N French, D Chen, J Du, TA Shestakova, J Shuman, K Tape, AM Virkkala, C Potter, S Goetz. 2022. Disturbances in North American boreal forest and tundra: impacts, interactions, and responses. Environmental Research Letters. <a href="https://doi.org/10.1088/1748-9326/ac98d7">https://doi.org/10.1088/1748-9326/ac98d7</a></p>
+          </li>
+          <li id="publication-80" value="80">
+            <p>Vogel, F., Crann, C. and Pisaric, M.F.J. 2022. Tracking local radiocarbon releases from nuclear power plants in southern Ontario (Canada) using annually-dated tree-ring records. Anthropocene, 38, <a href="https://doi.org/10.1016/j.ancene.2022.100338">https://doi.org/10.1016/j.ancene.2022.100338</a>.</p>
+          </li>
+          <li id="publication-79" value="79">
+            <p>Turner KW, BB Wolfe, I McDonald. 2022. Monitoring 13 years of drastic catchment change and the hydroecological responses of a drained thermokarst lake. Arctic Science. <a href="https://doi.org/10.1139/AS-2020-0022">https://doi.org/10.1139/AS-2020-0022</a></p>
+          </li>
+          <li id="publication-78" value="78">
+            <p>MacDonald LA, KW Turner, I McDonald, ML Kay, RI Hall, BB Wolfe. 2021. Isotopic evidence of increasing water abundance and lake hydrological change in Old Crow Flats, Yukon, Canada. Environmental Research Letters 16 124024.</p>
+          </li>
+          <li id="publication-77" value="77">
+            <p>Zugic, J, Pisaric, MFJ, McKenzie, SM, Parker, WC, Elliott, KA and Arain, MA. 2021. The Impact of Variable Retention Harvesting on Growth and Carbon Sequestration of a Red Pine (Pinus resinosa Ait.) Plantation Forest in Southern Ontario, Canada. Frontiers in Forests and Global Change. <a href="https://doi.org/10.3389/ffgc.2021.725890">https://doi.org/10.3389/ffgc.2021.725890</a>. <a href="https://www.frontiersin.org/articles/10.3389/ffgc.2021.725890/full">www.frontiersin.org/articles/10.3389/ffgc.2021.725890/full</a></p>
+          </li>
+          <li id="publication-76" value="76">
+            <p>Turner KW, MD Pearce, D Hughes. 2021. Detailed characterization and monitoring of a retrogressive thaw slump from remotely piloted aircraft systems and identifying associated influence on carbon and nitrogen export. Remote Sensing, section: Remote Sensing in Geology, Geomorphology and Hydrology, special issue: Applications of UAVs in Cold Region Ecological and Environmental Studies. Cover feature during early 2021.</p>
+          </li>
+          <li id="publication-75" value="75">
+            <p>Cocker, S., Pisaric, M.F.J., McCarthy, F., Vermaire, J.C., Beaupre, P., Cwynar, L. 2021. Dung analysis of the East Milford mastodon: dietary and environmental reconstructions. Canadian Journal of Earth Sciences. 58(10) <a href="https://doi.org/10.1139/cjes-2020-0164">https://doi.org/10.1139/cjes-2020-0164</a>.</p>
+          </li>
+          <li id="publication-74" value="74">
+            <p>Mackenzie, S., Pisaric, M.F.J. and Arain, A. 2021. Comparison of tree ring growths and eddy covariance-based ecosystem productivities in three different-aged pine plantation forests. Trees. 35(2): 583-595.</p>
+          </li>
+          <li id="publication-73" value="73">
+            <p>Ghotra, A., Lehnherr, I., Porter, T.J., and Pisaric, M.F.J. 2020. Tree-ring inferred atmospheric mercury concentrations in the Mackenzie Delta (NWT, Canada) peaked in the 1970s, but are increasing once more. ACS Earth and Space Chemistry. 4-3: 457–466.</p>
+          </li>
+          <li id="publication-72" value="72">
+            <p>Pisaric, M.F.J. and Smol, J.P. 2020. Arctic Ecology: A Palaeoenvironmental Perspective. In, Arctic Ecology, Edited by David Thomas. John Wiley. <a href="https://doi.org/10.1002/9781118846582.ch2">https://doi.org/10.1002/9781118846582.ch2</a>.</p>
+          </li>
+          <li id="publication-71" value="71">
+            <p>Copenheaver, C.A., Shumaker, K.L., Butcher, B.M., Hahn, G.E., Perkins, L.J., Dukes, C.J., Thompson, E.G., and Pisaric, M.F.J. 2020. Dendroclimatology of sugar maple (Acer saccharum): Climate-growth response in a late-successional species. Dendrochronologia. 63, <a href="https://doi.org/10.1016/j.dendro.2020.125747">https://doi.org/10.1016/j.dendro.2020.125747</a>.</p>
+          </li>
+          <li id="publication-70" value="70">
+            <p>Lange, J., Carrer, M., Pisaric, M.F.J., Porter, T.J., Seo, J-W., Trouillier, M. and Wilmking, M. 2019. Moisture‐driven shift in the climate sensitivity of white spruce xylem anatomical traits is coupled to large‐scale oscillation patterns across northern treeline in northwest North America. Global Change Biology. <a href="https://doi.org/10.1111/gcb.14947">https://doi.org/10.1111/gcb.14947</a></p>
+          </li>
+          <li id="publication-69" value="69">
+            <p>Zhu, L., Gunter, R., Rühland, K.M., Pisaric, M.F.J., Kokelj, S.V. and Smol, J.P. 2019. Impacts of road dust on small subarctic lake systems. Arctic. 72(4):434–457.</p>
+          </li>
+          <li id="publication-68" value="68">
+            <p>Prince, T., Pisaric, M.F.J. and Turner, K.W. 2018. Postglacial fire history from sedimentary charcoal and pollen in the southwest Yukon Territory, Canada. Frontiers in Ecology and Evolution – Paleoecology. <a href="https://doi.org/10.3389/fevo.2018.00209">https://doi.org/10.3389/fevo.2018.00209</a>.</p>
+          </li>
+          <li id="publication-67" value="67">
+            <p>McKenzie, S. Slater, G., Kim, S-T., Pisaric, M.F.J., and Arain, M.A. 2018. Influence of Seasonal Temperature on Tree-Ring δ13C in Different-age Temperate Pine Forests. Forest Ecology and Management. 419–420: 197-205.</p>
+          </li>
+          <li id="publication-66" value="66">
+            <p>Thienpont, J.R., Perreault, J.T., Korosi, J.B., Pisaric, M.F.J., and Blais, J.M. 2018. Has natural lake expansion and landscape inundation resulted in mercury increases in flooded lakes of the Great Slave Lowlands (Northwest Territories, Canada)? Journal of Paleolimnology. <a href="https://doi.org/10.1007/s10933-018-0063-7">https://doi.org/10.1007/s10933-018-0063-7</a></p>
+          </li>
+          <li id="publication-65" value="65">
+            <p>Giordano BV, KW Turner, FF Hunter. 2018. Geospatial Analysis and Seasonal Distribution of West Nile Virus Vectors (Diptera: Culicidae) in Southern Ontario, Canada. International Journal of Environmental Research and Public Health: 15(4), 614, doi:10.3390/ijerph15040614</p>
+          </li>
+          <li id="publication-64" value="64">
+            <p>Balabubramaniam AM, AS Medeiros, KW Turner, RI Hall, BB Wolfe. 2017. Biotic responses to multiple aquatic and terrestrial gradients in shallow subarctic lakes (Old Crow Flats, Yukon Territory, Canada). Arctic Science: 3: 277-300, <a href="https://dx.doi.org/10.1139/as-2016-0021">dx.doi.org/10.1139/as-2016-0021</a></p>
+          </li>
+          <li id="publication-63" value="63">
+            <p>MacDonald LA, BB Wolfe, KW Turner, L Anderson, CD Arp, SJ Birks, F Bouchard, TWD Edwards, N Farquharson, RI Hall, I McDonald, B Narancic, C Ouimet, R Pienitz, J Tondu, H White. 2017. A synthesis of thermokarst lake water balance in high-latitude regions of North America from isotope tracers. Arctic Science: 118-149, <a href="https://dx.doi.org/10.1139/as-2016-0019">dx.doi.org/10.1139/as-2016-0019</a></p>
+          </li>
+          <li id="publication-62" value="62">
+            <p>Tondu JM, KW Turner, JA Wiklund, BB Wolfe, RI Hall, I McDonald. 2017. Limnological evolution of Zelma Lake, a recently drained thermokarst lake in Old Crow Flats (Yukon, Canada). Arctic Science 220-236, <a href="https://dx.doi.org/10.1139/as-2016-0012">dx.doi.org/10.1139/as-2016-0012</a></p>
+          </li>
+          <li id="publication-61" value="61">
+            <p>Bouchard F, LA MacDonald, KW Turner, JR Thienpont, AS Medeiros, BK Biskaborn, J Korosi, RI Hall, R Pienitz, BB Wolfe. 2017. Paleolimnology of thermokarst lakes: a window into permafrost landscape evolution. Arctic Science: 91-117, <a href="https://dx.doi.org/10.1139/as-2016-0022">dx.doi.org/10.1139/as-2016-0022</a></p>
+          </li>
+          <li id="publication-60" value="60">
+            <p>Korosi, J., Thienpont, J.R., Pisaric, M.F.J., Perreault, J.T., deMontigny, P., Armstrong, T., Kokelj, S.V., Blais, J.M. and Smol, J.P. 2017. Tracking extensive lake expansion into critical wood bison habitat of the southern Northwest Territories, Canada using remote sensing and lake sediments. Nature Communications. Feb 23;8:14510. doi: 10.1038/ncomms14510</p>
+          </li>
+          <li id="publication-59" value="59">
+            <p>Davis, E.L., Courtney Mustaphi, C.J., Pisaric, M.F.J. (Accepted June 2017). Forests, fire histories, and futures of Columbian and Rocky Mountain forests, western Canada. Western Geography.</p>
+          </li>
+          <li id="publication-58" value="58">
+            <p>Courtney Mustaphi, C. and Pisaric, M.F.J. 2017. Forest vegetation change and disturbance interactions over the past 7500 years at Sasquatch Lake, Columbia Mountains, western Canada. Quaternary International. DOI: 10.1016/j.quaint.2017.03.045</p>
+          </li>
+          <li id="publication-57" value="57">
+            <p>Pisaric, M.F.J. 2017. Paleoclimatology. In, International Encyclopedia of Geography: People, the Earth, Environment, and Technology. Wiley-Association of American Geographers.</p>
+          </li>
+          <li id="publication-56" value="56">
+            <p>Davis, E.L., Courtney Mustaphi (double surname), C.J., Pisaric, M.F.J., Vermaire, J., and Moser, K.A. 2016. Determinants of fire activity at the wildland-urban interface of Jasper, Alberta over the last 3500 years. Quaternary Research. 86(3): 247-259.</p>
+          </li>
+          <li id="publication-55" value="55">
+            <p>Mullan, DJ., Swindles, G.T., Patterson, TR., Galloway, J., Macumber, AL., Falck, H., Crossley, LH., Chen, J., Pisaric, MFJ. 2016. Climate Change and the Long-term Viability of the World&#x27;s Busiest Heavy-haul Ice Road. Theoretical and Applied Climatology. doi:10.1007/s00704-016-1830-x.</p>
+          </li>
+          <li id="publication-54" value="54">
+            <p>Stretch, V., Gedalof, Z., Cockburn, JC. and Pisaric, MFJ. 2016. Sensitivity of reconstructed fire histories to detection criteria in mixed-severity landscapes. Forestry Ecology and Management.</p>
+          </li>
+          <li id="publication-53" value="53">
+            <p>Eickmeyer, D.C., Kimpe, L.E., Kokelj, S.V., Pisaric, M.F.J., Smol, J.P., Sanei, H., Thienpont, J.R., and Blais, J.M. 2016. Interactions of polychlorinated biphenyls and organochlorine pesticides with sedimentary organic matter of retrogressive thaw slump-affected lakes in the tundra uplands adjacent to the Mackenzie Delta, NT, Canada. Journal of Geophysical Research – Biogeosciences. 121(2):411–421</p>
+          </li>
+          <li id="publication-52" value="52">
+            <p>Lantz TC and KW Turner. 2015. Increase in the frequency of catastrophic lake drainage in the Old Crow Flats, Yukon. Journal of Geophysical Research: Biogeosciences, 120, 513-524, doi: 10.1002/2014JG002744.Courtney Mustaphi, C., Gedalof, Z., Daniels, L.D. and Pisaric, M.F.J. 2015. Paleoecological and sedimentological data from: “A classification for macroscopic charcoal morphologies found in Holocene lacustrine sediments.” Open Quaternary.</p>
+          </li>
+          <li id="publication-51" value="51">
+            <p>Courtney Mustaphi, C., Davis, E., Perreault, J. and Pisaric, M.F.J. 2015. Spatial variability of recent macroscopic charcoal deposition in a small subalpine lake with implications for watershed scale fire regime reconstructions. Journal of Paleolimnology. 54(1): 71-86.</p>
+          </li>
+          <li id="publication-50" value="50">
+            <p>Pisaric, M.F.J. and Smol, J.P. Submitted August 2014. Arctic Ecology: A Palaeoenvironmental Perspective. In, Arctic Ecology, Edited by David N. Thomas, Wiley‐Blackwell.</p>
+          </li>
+          <li id="publication-49" value="49">
+            <p>Coleman, K.A., Palmer, M.J., Korosi, J.B., Kokelj, S.V., *Jackson, K., Hargan, K., *Courtney Mustaphi, C., *Thienpont, J.R., Kimpe, L.E., Blais, J.M., Pisaric, M.F.J. and Smol, J.P.(2015). Tracking the impacts of recent warming and thaw of permafrost peatlands on aquatic ecosystems: a multi-proxy approach using remote sensing and lake sediments. Boreal Environment Research. 20: 363-377</p>
+          </li>
+          <li id="publication-48" value="48">
+            <p>Thienpont, J.R., Korosi, J.B., Cheng, E.S., Deasley, K., Pisaric, M.F.J. and Smol, J.P.(2015). Recent climate warming favours more specialized cladoceran taxa in western Canadian Arctic lakes. Journal of Biogeography. 42(8): 1553–1565.</p>
+          </li>
+          <li id="publication-47" value="47">
+            <p>Turner KW, BB Wolfe, TWD Edwards, TC Lantz, RI Hall, G Larocque. 2014. Controls on water balance of shallow thermokarst lakes and their relations with catchment characteristics: a multi-year, landscape-scale assessment based on water isotope tracers and remote sensing in Old Crow Flats, Yukon (Canada). Global Change Biology 20 (5): 1585-1603.</p>
+          </li>
+          <li id="publication-46" value="46">
+            <p>Turner KW, TWD Edwards , BB Wolfe. 2014. Characterising runoff generation processes in a lake-rich thermokarst landscape (Old Crow Flats, Yukon, Canada) using δ18O, δ2H and d-excess measurements. Permafrost and Periglacial Processes 25: 53-59.</p>
+          </li>
+          <li id="publication-45" value="45">
+            <p>Thienpont, J.R., Steele, C., Vermaire, J.C., Pisaric, M.F.J., Kokelj, S.V. and Smol, J.P. 2014. Synchronous changes in chironomid assemblages following a major saltwater intrusion in two coastal Arctic lake ecosystems. Journal of Paleolimnology.</p>
+          </li>
+          <li id="publication-44" value="44">
+            <p>Lavery, J.M., Kurek, J., Rühland, K., Gillis, C.A., Pisaric,M.F.J. and Smol, J.P. 2014. Rock snot and lake mud: Exploring the history of recent blooms of Didymosphenia geminata using information contained in lake sediments. Canadian Young Scientist Journal.</p>
+          </li>
+          <li id="publication-43" value="43">
+            <p>Copenheaver, C., McCune, R.C., Sorensen,E.A., Pisaric, M.F.J. and Beale, B.J. Accepted August 2014. Decreased radial growth in sugar maple trees tapped for maple syrup. Forestry Chronicle.</p>
+          </li>
+          <li id="publication-42" value="42">
+            <p>Courtney Mustaphi, C. and Pisaric, M.F.J. Accepted July 2014. A classification for macroscopic charcoal morphologies found in Holocene lacustrine sediments. Progress in Physical Geography.</p>
+          </li>
+          <li id="publication-41" value="41">
+            <p>Upiter, L.M., Vermaire, J.C., Patterson, R.T., Crann, C., Galloway, J.M., Macumber, A.L., Neville, L.A., Swindles, G.T., Falck, H., Roe, H.M. and Pisaric, M.F.J. 2014. Middle to late Holocene chironomid-inferred July temperatures for the central Northwest Territories, Canada. Journal of Paleolimnology.</p>
+          </li>
+          <li id="publication-40" value="40">
+            <p>Morris, J., Courtney Mustaphi, C., Carter, V., Watt, J., Derr, K., Pisaric, M.F.J., Anderson, R.S., and Brunelle, A. 2014. Do bark beetle remains in lake sediments correspond to severe outbreaks? A review of published and ongoing research. Quaternary International.</p>
+          </li>
+          <li id="publication-39" value="39">
+            <p>Dick, M., Porter, T.J., Pisaric, M.F.J., Wertheimer, È., deMontigny, P., Perreault, J.T. and Robillard, K-L. 2014. A multi-century eastern white pine tree-ring chronology developed from salvaged river logs and its utility for dating heritage structures in Canada&#x27;s National Capital Region. Dendrochronologia.</p>
+          </li>
+          <li id="publication-38" value="38">
+            <p>Lavery, J.M., Kurek, J., Rühland, K., Gillis, C.A., Pisaric,M.F.J. and Smol, J.P. 2014. Exploring the environmental context of recent Didymosphenia geminata blooms in Gaspésie, Québec, using paleolimnology. Canadian Journal of Fisheries and Aquatic Sciences.</p>
+          </li>
+          <li id="publication-37" value="37">
+            <p>Courtney Mustaphi, C. and Pisaric, M.F.J. 2013. Holocene climate-fire-vegetation interactions at a subalpine watershed in southeastern British Columbia, Canada. Quaternary Research</p>
+          </li>
+          <li id="publication-36" value="36">
+            <p>Bouchard F, KW Turner, LA MacDonald, C Deakin, H White, N Farquharson, AS Medeiros, BB Wolfe, RI Hall, R Pienitz, TWD Edwards. 2013. Vulnerability of shallow subarctic lakes to evaporate and desiccate when snowmelt runoff is low. Geophysical Research Letters 40: 6112-6117.</p>
+          </li>
+          <li id="publication-35" value="35">
+            <p>Tondu JM, KW Turner, BB Wolfe, RI Hall, TWD Edwards, I McDonald. 2013. Using water isotope tracers to develop the hydrological component of a long-term aquatic ecosystem monitoring program for a northern lake-rich landscape. Arctic, Antarctic, and Alpine Research 45 (4): 594-614.</p>
+          </li>
+          <li id="publication-34" value="34">
+            <p>Thienpont, J.R., Kokelj, S.V., Korosi, J.B., Cheng, E.S., Desjardins, C., Kimpe, L.E., Blais, J.M., Pisaric, M.F.J. and Smol, J. 2013. Exploratory hydrocarbon drilling impacts to Arctic lake ecosystems. PLOS ONE. 8(11). DOI: 10.1371/journal.pone.0078875.</p>
+          </li>
+          <li id="publication-33" value="33">
+            <p>Klemm, J., Herzschuh, U., Pisaric, M.F.J., Telford, R.J., Heim, B. and Pestryakova, L.A. 2013. Assessment of a modern pollen-climate calibration set for Arctic tundra and northern taiga biomes from northern Yakutia (eastern Siberia) and its applicability to a Holocene record from the Lena delta. Palaeogeography, Palaeoclimatology, Palaeoecology. 386:702-713.</p>
+          </li>
+          <li id="publication-32" value="32">
+            <p>Colin J. Courtney Mustaphi and Michael F.J. Pisaric. 2013. Varying influence of climate and aspect as controls of montane forest fire regimes during the late Holocene, south-eastern British Columbia, Canada. Journal of Biogeography. 40(10): 1983–1996. DOI: 10.1111/jbi.12143</p>
+          </li>
+          <li id="publication-31" value="31">
+            <p>Porter, T.J., Pisaric, M.F.J., Kokelj, S.V. and Peter deMontigny. 2013. A ring-width-based reconstruction of June-July minimum temperatures since AD 1245 from a network of white spruce stands in the Mackenzie Delta region, northwestern Canada. Quaternary Research. 80(2):167-179.</p>
+          </li>
+          <li id="publication-30" value="30">
+            <p>Porter, T.J., Pisaric, M.F.J., Field, R., Kokelj, S.V., Edwards, T.W.D., deMontigny, P., Healey, R. and LaGrande, A. 2013. April-July minimum temperatures since AD 1780 recontructed from stable oxygen isotope ratios in white spruce tree-rings from the Mackenzie Delta, northwestern Canada. Climate Dynamics. 42(3-40):771-785.</p>
+          </li>
+          <li id="publication-29" value="29">
+            <p>Vermaire, J.C., Pisaric, M.F.J., Thienpont, J.R., Courtney Mustaphi, C.J., Kokelj, S.V. and Smol, J.P. 2013. Arctic climate warming and sea ice declines lead to increased storm surge activity. Geophysical Research Letters. 40(7):1386–1390. ***Selected as an Editor’s Research highlight for the EOS, Transactions American Geophysical Union</p>
+          </li>
+          <li id="publication-28" value="28">
+            <p>Thienpont J.R., Rühland, K.M., Pisaric, M.F.J., Kokelj, S.V., Kimpe, L.E., Blais, J.M., and Smol, J.P. 2013. Biological responses to permafrost thaw slumping in Canadian Arctic lakes. Freshwater Biology 58(2): 337–353.</p>
+          </li>
+          <li id="publication-27" value="27">
+            <p>MacDonald LA, KW Turner, AM Balasubramaniam, BB Wolfe, RI Hall and JN Sweetman. 2012. Tracking hydrological responses of a thermokarst lake in the Old Crow Flats (Yukon Territory, Canada) to recent climate variability using aerial photos and paleolimnological methods. Hydrological Processes 26: 117-129.</p>
+          </li>
+          <li id="publication-26" value="26">
+            <p>Deison, R. Smol, J.P., Kokelj, S.V., Pisaric, M.F.J., Kimpe, L.E., Poulain, A.J., Sanei, H., Thienpont, J.R., and Blais, J.M. 2012. Spatial and temporal assessment of mercury and organic matter in lakes affected by thawing permafrost in the Mackenzie Delta uplands, NT, Canada. Environmental Science &amp; Technology. 46(16): 8748–8755.</p>
+          </li>
+          <li id="publication-25" value="25">
+            <p>Thienpont, J.R., Johnson, D., Nesbitt, H., Kokelj, S.V., Pisaric, M.F.J. and Smol, J.P. 2012. Arctic coastal freshwater ecosystem responses to a major saltwater intrusion: a landscape-scale palaeolimnological analysis. Holocene. 22(12):1451-1460.</p>
+          </li>
+          <li id="publication-24" value="24">
+            <p>Deasley, K., Korosi, J.B., Thienpont, J.R., Kokelj, S.V., Pisaric, M.F.J., and Smol, J.P. 2012. Investigating the response of Cladocera to a major saltwater intrusion event in an Arctic lake from the outer Mackenzie Delta (NT, Canada). Journal of Paleolimnology. 48(2):287-296.</p>
+          </li>
+          <li id="publication-23" value="23">
+            <p>Kokelj, S.V., Lantz, T.C., Solomon, S., Pisaric, M.F.J., Keith, D., Morse, P., Thienpont, J.R., Smol, J.P., and Esagok, D. 2012. Utilizing multiple sources of knowledge to investigate northern environmental change: Regional ecological impacts of a storm surge in the outer Mackenzie Delta, N.W.T. Arctic.</p>
+          </li>
+          <li id="publication-22" value="22">
+            <p>Porter, T.J., and Pisaric, M.F.J. 2011. Temperature-growth divergence in white spruce forests of northwestern North America began in the late-19th century. Global Change Biology. 17, 3418–3430, doi: 10.1111/j.1365-2486.2011.02507.x. Selected to the Faculty of 1000 - F1000 Prime Ecology section.</p>
+          </li>
+          <li id="publication-21" value="21">
+            <p>Wolfe BB, MM Humphries, MFJ Pisaric, AM Balasubramaniam, CR Burn, L Chan, D Cooley, DG Froese, S Graupe, RI Hall, T Lantz, TJ Porter, P Roy-Leveillee, KW Turner, SD Wesche and M Williams. 2011. Environmental change and traditional use of the Old Crow Flats in northern Canada: An IPY opportunity to meet the challenges of the new northern research paradigm. Arctic 64: 127-135.</p>
+          </li>
+          <li id="publication-20" value="20">
+            <p>Pisaric, M.F.J., Thienpont, J., Kokelj, S.V., Nesbitt, H., Lantz, T., Solomon, S., and Smol, J.P. 2011. Impacts of a recent storm surge on an Arctic ecosystem examined within a millennial timescale. Proceedings of the National Academy of Sciences. 108(22): 8960-8965. doi:10.1073/pnas.1018527108. ***Awarded the H.C. Cowles Award in February 2012 by the Association of American Geographers – Biogeography Specialty Group</p>
+          </li>
+          <li id="publication-19" value="19">
+            <p>Johnstone, J.F., McIntire, E., Pedersen, E., King, G. and Pisaric, M.F.J. 2010. A sensitive slope: Estimating landscape patterns of forest resilience in a changing climate. Ecosphere 1(6): art 14.</p>
+          </li>
+          <li id="publication-18" value="18">
+            <p>Turner KW, BB Wolfe and TWD Edwards. 2010. Characterizing the role of hydrological processes on lake water balances in the Old Crow Flats, Yukon Territory, Canada, using water isotope tracers. Journal of Hydrology 386: 103-117</p>
+          </li>
+          <li id="publication-17" value="17">
+            <p>Pisaric, M.F.J., St-Onge, S.M. and Kokelj, S.V. 2009. Tree-ring reconstruction of early-growing season precipitation from Yellowknife, Northwest Territories, Canada. Arctic, Antarctic and Alpine Research. 41(4): 486-496.</p>
+          </li>
+          <li id="publication-16" value="16">
+            <p>Porter, T.J., Pisaric, M.F.J., Kokelj, S.V. and Edwards, T.W.D. 2009. Climatic signals in δ13C and δ18O of tree-rings from white spruce in the Mackenzie Delta region, northern Canada. Arctic, Antarctic and Alpine Research. 41(4): 497-505.</p>
+          </li>
+          <li id="publication-15" value="15">
+            <p>Wolfe BB and KW Turner. 2008. Near-record precipitation causes rapid drainage of Zelma Lake, Old Crow Flats, northern Yukon Territory. Meridian Spring/Summer issue: 7-12.</p>
+          </li>
+          <li id="publication-14" value="14">
+            <p>Pisaric, M.F..J., King, D. MacIntosh, A. and Bemrose, R. 2008. Impact of the 1998 ice storm on the health of sugar maple (Acer saccharum Marsh) dominated forest stands in Gatineau Park, Quebec. Journal of the Torrey Botanical Society. 135(4): 530–539.</p>
+          </li>
+          <li id="publication-13" value="13">
+            <p>Kokelj, S.V., Pisaric, M.F.J. and Burn, C.R.. 2007. Cessation of ice-wedge development during the 20th century in spruce forests of eastern Mackenzie Delta, Northwest Territories, Canada. Canadian Journal of Earth Sciences. 44(11): 1503-1515.</p>
+          </li>
+          <li id="publication-12" value="12">
+            <p>Pisaric, M.F.J., Carey, S.K., Kokelj, S.V. and Youngblut, D. 2007. Anomalous 20th century tree growth, Mackenzie Delta, Northwest Territories, Canada. Geophysical Research Letters. 34, L05714, doi:10.1029/2006GL029139, 2007.</p>
+          </li>
+          <li id="publication-11" value="11">
+            <p>Karst-Riddoch, T.L., Pisaric, M.F.J., Youngblut, D. and Smol, J.P. 2005. Postglacial record of diatom assemblage changes related to climate in an alpine lake from the northern Rocky Mountains, Canada. Canadian Journal of Botany. 83(8): 968-982.</p>
+          </li>
+          <li id="publication-10" value="10">
+            <p>Karst-Riddoch, T.L., Pisaric, M.F.J. and Smol, J.P. 2005. Diatom responses to 20th century climate-related environmental changes in high-elevation mountain lakes of the northern Canadian Cordillera. Journal of Paleolimnology. 33:265-282.</p>
+          </li>
+          <li id="publication-9" value="9">
+            <p>MacDonald, G.M., Edwards, T.W.D., Gervais, B., Laing, T., Pisaric, M.F.J., Porinchu, D., Snyder, J., Solovieva, N., Tarasov, P. and Wolfe, B. 2004. Recent paleolimnological research from northern Russian Eurasia. In, R. Pienitz, M.S.V. Douglas, and J.P. Smol (eds.). Long term Environmental Change in Arctic and Antarctic Lakes. Kluwer Academic Publishers, Dordrecht, Netherlands.</p>
+          </li>
+          <li id="publication-8" value="8">
+            <p>Bigelow, N.H., Brubaker, L.B., Edwards, M.E., Harrison, S.P., Prentice, I.C., Anderson, P.M., Andreev, A.A., Bartlein, P.J., Christensen, T.R., Cramer, W., Kaplan, J.O., Lozhkin, A.V., Matveyeva, N.V., Murray, D.F., McGuire, A.D., Razzhivin, V.Y., Ritchie, J.C., Smith, B., Walker, D.A., Gajewski, K., Wolf, V., Holmqvist, B.H., Igarashi, Y., Kremenetskii, K., Paus, A., Pisaric, M.F.J., and Volkova, V.S. 2003. Climate change and Arctic ecosystems: 1. Vegetation changes north of 55_N between the last glacial maximum, mid-Holocene, and present. Journal of Geophysical Research. 108:D19, 8170, doi:10.1029/2002JD002558.</p>
+          </li>
+          <li id="publication-7" value="7">
+            <p>Graumlich, L.J., Pisaric, M.F.J., Waggoner, L., Littell, J.S., and King, J.C. 2003. Upper Yellowstone River flow and teleconnections with Pacific Basin climate variability during the past three centuries. Climatic Change. 59(1):245-262.</p>
+          </li>
+          <li id="publication-6" value="6">
+            <p>Pisaric, M.F.J., Holt, C., Szeicz, J.M., Karst, T and Smol, J.P. 2003. Holocene treeline dynamics in the mountains of northeastern British Columbia, Canada, inferred from fossil pollen and stomates. The Holocene. 13(2): 161-173.</p>
+          </li>
+          <li id="publication-5" value="5">
+            <p>Pisaric, M.F.J. 2002. Long-distance transport of terrestrial plant material by convection resulting from forest fires. Journal of Paleolimnology. 28(3):349-354.</p>
+          </li>
+          <li id="publication-4" value="4">
+            <p>Pisaric, M.F.J., MacDonald, G.M., Velichko, A.A. and Cwynar, L.C. 2001. The late-glacial and post-glacial vegetation history of the northwestern limits of Beringia based on pollen, stomate and megafossil evidence. Quaternary Science Reviews. 20:235-245.</p>
+          </li>
+          <li id="publication-3" value="3">
+            <p>Pisaric, M.F.J., MacDonald, G.M., Cwynar, L.C. and Velichko, A.A. 2001. Modern pollen and stomate spectra from lake sediments from north-central Siberia: their use in interpreting late-Quaternary fossil pollen assemblages. Arctic, Antarctic and Alpine Research. 33(1): 19-27.</p>
+          </li>
+          <li id="publication-2" value="2">
+            <p>Pisaric, M.F.J., Szeicz, J.M., Karst, T. and Smol, J.P. 2000. Comparison of pollen and stomate spectra as indicators of treeline in montane and alpine lake sediments from northwestern Canada. Canadian Journal of Botany. 78:1180-1186.</p>
+          </li>
+          <li id="publication-1" value="1">
+            <p>Pisaric, M.F.J., Clayden, S.L., MacDonald, G.M. and Cwynar, L.C. 1998. A statistical analysis of pollen and stomata content of lake surface-sediments across a vegetation and climatic gradient in the lower Lena River region, Siberia. Geological Society of America Abstracts with Programs. 30(7).</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer id="resources" class="footer"><div class="container"><div class="footer-top"><div><p class="footer-title">Water &amp; Environment Research Group</p><p>Brock University<br>St. Catharines, Ontario, Canada</p></div><nav class="footer-links" aria-label="Resources"><a href="facilities.html">Equipment &amp; facilities</a><a href="protocols.html">Lab protocols &amp; data</a><a href="https://waterandenvironmentlab.weebly.com/media.html">Media</a><a href="contact.html">Contact</a></nav></div><div class="footer-bottom">Water &amp; Environment Research Group · Brock University</div></div></footer>
+  <script>
+    /* Mobile navigation: links stay visible if JavaScript is unavailable. */
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.getElementById('navigation');
+    const moreDropdown = navigation.querySelector('.nav-more');
+    function setMenu(open) {
+      if (!open) moreDropdown.open = false;
+      navigation.classList.toggle('is-open', open);
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.textContent = open ? 'Close' : 'Menu';
+    }
+    moreDropdown.addEventListener('mouseenter', () => {
+      if (window.matchMedia('(hover: hover)').matches) moreDropdown.open = true;
+    });
+    moreDropdown.addEventListener('mouseleave', () => {
+      if (window.matchMedia('(hover: hover)').matches) moreDropdown.open = false;
+    });
+    menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+    navigation.addEventListener('click', event => {
+      if (event.target.closest('a')) {
+        moreDropdown.open = false;
+        if (window.matchMedia('(max-width: 820px)').matches) setMenu(false);
+      }
+    });
+    document.addEventListener('click', event => {
+      if (!moreDropdown.contains(event.target)) moreDropdown.open = false;
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && moreDropdown.open) {
+        moreDropdown.open = false;
+        moreDropdown.querySelector('summary').focus();
+        return;
+      }
+      if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+        setMenu(false); menuButton.focus();
+      }
+    });
+    document.documentElement.classList.add('js');
+  </script>
+</body>
+</html>
