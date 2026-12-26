@@ -50,9 +50,9 @@
     .section-description { color:var(--muted); max-width:400px; margin-bottom:0; }
     .research-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
     /* Replace each card's image URL independently when the research photos are ready. */
-    .research-card:nth-child(1) { --research-image:url('IMG_8007.jpg'); }
-    .research-card:nth-child(2) { --research-image:url('burn.jpg'); }
-    .research-card:nth-child(3) { --research-image:url('core.jpeg'); }
+    .research-card:nth-child(1) { --research-image:url('assets/images/IMG_8007.jpg'); }
+    .research-card:nth-child(2) { --research-image:url('assets/images/burn.jpg'); }
+    .research-card:nth-child(3) { --research-image:url('assets/images/core.jpeg'); }
     .research-card { display:flex; flex-direction:column; border-top:2px solid var(--blue); padding:28px; border-radius:4px; overflow:hidden; background:linear-gradient(180deg,rgba(247,247,242,.78),rgba(247,247,242,.60)),var(--research-image) center / cover no-repeat; }
     .research-card .text-link { margin-top:auto; }
     .research-card .number { display:block; color:var(--ink); font-size:.8rem; margin-bottom:27px; }
@@ -141,7 +141,7 @@
     .profile-link { display:inline-flex; width:44px; height:44px; align-items:center; justify-content:center; border:1px solid #73877b; border-radius:3px; background:var(--green); }
     .profile-link[href]:hover { border-color:var(--blue); background:#d5e2d2; }
     .profile-link img { width:32px; height:32px; object-fit:contain; }
-    .profile-link img[src="profile-icons/openalex.png"] { padding:2px; border-radius:3px; background:#fff; }
+    .profile-link img[src="assets/images/profile-icons/openalex.png"] { padding:2px; border-radius:3px; background:#fff; }
     .student-note { padding:32px 0 0; border-top:1px solid var(--line); }
     .student-note h2 { font-size:1.6rem; margin-bottom:16px; }
     .student-note p { max-width:720px; margin-bottom:0; }
@@ -163,15 +163,15 @@
       .profile-role { margin-inline-start:.2em; font-size:.72rem; }
     }
   </style>
-  <link rel="stylesheet" href="site-navigation.css">
-  <script src="site-navigation.js"></script>
+  <link rel="stylesheet" href="assets/css/site-navigation.css">
+  <script src="assets/js/site-navigation.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Water and Environment Research Group home">
-        <img class="brand-mark" src="logo.png" alt="" width="56" height="56">
+        <img class="brand-mark" src="assets/images/logo.png" alt="" width="56" height="56">
         <span><span class="brand-name">Water &amp; Environment<br>Research Group</span><span class="brand-affiliation">Brock University</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
@@ -210,7 +210,7 @@
           <div class="professor-details">
             <section aria-labelledby="michael-pisaric-contact">
               <figure class="professor-photo">
-                <img src="prof_photos/mp_photo.png" alt="Dr. Michael Pisaric" width="249" height="248" loading="lazy">
+                <img src="assets/images/professors/mp_photo.png" alt="Dr. Michael Pisaric" width="249" height="248" loading="lazy">
               </figure>
               <h3 id="michael-pisaric-contact">Contact information</h3>
               <dl class="contact-details">
@@ -225,10 +225,10 @@
             <div class="professor-profiles">
               <h3>Profiles</h3>
               <div class="profile-links" role="group" aria-label="Dr. Michael Pisaric profiles">
-                <a class="profile-link" href="https://brocku.ca/social-sciences/geography/faculty-and-staff/michael-pisaric/" aria-label="Dr. Michael Pisaric: Brock University" title="Brock University"><img src="profile-icons/brock-university.png" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://scholar.google.ca/citations?user=CVGMqcwAAAAJ&amp;hl=en" aria-label="Dr. Michael Pisaric: Google Scholar" title="Google Scholar"><img src="profile-icons/google-scholar.ico" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://www.researchgate.net/profile/Michael-Pisaric" aria-label="Dr. Michael Pisaric: ResearchGate" title="ResearchGate"><img src="profile-icons/researchgate.ico" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://www.linkedin.com/in/michael-pisaric-frcgs-115236127/" aria-label="Dr. Michael Pisaric: LinkedIn" title="LinkedIn"><img src="profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://brocku.ca/social-sciences/geography/faculty-and-staff/michael-pisaric/" aria-label="Dr. Michael Pisaric: Brock University" title="Brock University"><img src="assets/images/profile-icons/brock-university.png" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://scholar.google.ca/citations?user=CVGMqcwAAAAJ&amp;hl=en" aria-label="Dr. Michael Pisaric: Google Scholar" title="Google Scholar"><img src="assets/images/profile-icons/google-scholar.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://www.researchgate.net/profile/Michael-Pisaric" aria-label="Dr. Michael Pisaric: ResearchGate" title="ResearchGate"><img src="assets/images/profile-icons/researchgate.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://www.linkedin.com/in/michael-pisaric-frcgs-115236127/" aria-label="Dr. Michael Pisaric: LinkedIn" title="LinkedIn"><img src="assets/images/profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
 </div>
             </div>
           </div>
@@ -238,7 +238,7 @@
           <div class="professor-details">
             <section aria-labelledby="kevin-turner-contact">
               <figure class="professor-photo">
-                <img src="prof_photos/kt_photo.jpg" alt="Dr. Kevin Turner" width="800" height="533" loading="lazy">
+                <img src="assets/images/professors/kt_photo.jpg" alt="Dr. Kevin Turner" width="800" height="533" loading="lazy">
               </figure>
               <h3 id="kevin-turner-contact">Contact information</h3>
               <dl class="contact-details">
@@ -253,9 +253,9 @@
             <div class="professor-profiles">
               <h3>Profiles</h3>
               <div class="profile-links" role="group" aria-label="Dr. Kevin Turner profiles">
-                <a class="profile-link" href="https://brocku.ca/social-sciences/geography/faculty-and-staff/kevin-turner/" aria-label="Dr. Kevin Turner: Brock University" title="Brock University"><img src="profile-icons/brock-university.png" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://openalex.org/authors/A5039256895" aria-label="Dr. Kevin Turner: OpenAlex" title="OpenAlex"><img src="profile-icons/openalex.png" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://www.linkedin.com/in/kevin-turner-4b5b821a/" aria-label="Dr. Kevin Turner: LinkedIn" title="LinkedIn"><img src="profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://brocku.ca/social-sciences/geography/faculty-and-staff/kevin-turner/" aria-label="Dr. Kevin Turner: Brock University" title="Brock University"><img src="assets/images/profile-icons/brock-university.png" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://openalex.org/authors/A5039256895" aria-label="Dr. Kevin Turner: OpenAlex" title="OpenAlex"><img src="assets/images/profile-icons/openalex.png" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://www.linkedin.com/in/kevin-turner-4b5b821a/" aria-label="Dr. Kevin Turner: LinkedIn" title="LinkedIn"><img src="assets/images/profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
 </div>
             </div>
           </div>
@@ -265,7 +265,7 @@
           <div class="professor-details">
             <section aria-labelledby="kelly-biagi-contact">
               <figure class="professor-photo">
-                <img src="prof_photos/kb_photo.jpg" alt="Dr. Kelly Biagi" width="800" height="800" loading="lazy">
+                <img src="assets/images/professors/kb_photo.jpg" alt="Dr. Kelly Biagi" width="800" height="800" loading="lazy">
               </figure>
               <h3 id="kelly-biagi-contact">Contact information</h3>
               <dl class="contact-details">
@@ -280,10 +280,10 @@
             <div class="professor-profiles">
               <h3>Profiles</h3>
               <div class="profile-links" role="group" aria-label="Dr. Kelly Biagi profiles">
-                <a class="profile-link" href="https://brocku.ca/mathematics-science/earth-sciences/kelly-biagi-2/" aria-label="Dr. Kelly Biagi: Brock University" title="Brock University"><img src="profile-icons/brock-university.png" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://scholar.google.com/citations?hl=en&amp;user=QjBbrSoAAAAJ" aria-label="Dr. Kelly Biagi: Google Scholar" title="Google Scholar"><img src="profile-icons/google-scholar.ico" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://www.researchgate.net/profile/Kelly-Biagi" aria-label="Dr. Kelly Biagi: ResearchGate" title="ResearchGate"><img src="profile-icons/researchgate.ico" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://www.linkedin.com/in/landscapehydrologyandrestorationgroup/" aria-label="Dr. Kelly Biagi: LinkedIn" title="LinkedIn"><img src="profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://brocku.ca/mathematics-science/earth-sciences/kelly-biagi-2/" aria-label="Dr. Kelly Biagi: Brock University" title="Brock University"><img src="assets/images/profile-icons/brock-university.png" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://scholar.google.com/citations?hl=en&amp;user=QjBbrSoAAAAJ" aria-label="Dr. Kelly Biagi: Google Scholar" title="Google Scholar"><img src="assets/images/profile-icons/google-scholar.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://www.researchgate.net/profile/Kelly-Biagi" aria-label="Dr. Kelly Biagi: ResearchGate" title="ResearchGate"><img src="assets/images/profile-icons/researchgate.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://www.linkedin.com/in/landscapehydrologyandrestorationgroup/" aria-label="Dr. Kelly Biagi: LinkedIn" title="LinkedIn"><img src="assets/images/profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
 </div>
             </div>
           </div>
@@ -293,7 +293,7 @@
           <div class="professor-details">
             <section aria-labelledby="vaughn-mangal-contact">
               <figure class="professor-photo">
-                <img src="prof_photos/vm_photo.jpg" alt="Dr. Vaughn Mangal" width="800" height="600" loading="lazy">
+                <img src="assets/images/professors/vm_photo.jpg" alt="Dr. Vaughn Mangal" width="800" height="600" loading="lazy">
               </figure>
               <h3 id="vaughn-mangal-contact">Contact information</h3>
               <dl class="contact-details">
@@ -308,10 +308,10 @@
             <div class="professor-profiles">
               <h3>Profiles</h3>
               <div class="profile-links" role="group" aria-label="Dr. Vaughn Mangal profiles">
-                <a class="profile-link" href="https://brocku.ca/mathematics-science/chemistry/vaughn-mangal/" aria-label="Dr. Vaughn Mangal: Brock University" title="Brock University"><img src="profile-icons/brock-university.png" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://scholar.google.com/citations?user=bie8cH8AAAAJ&amp;hl=en" aria-label="Dr. Vaughn Mangal: Google Scholar" title="Google Scholar"><img src="profile-icons/google-scholar.ico" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://www.researchgate.net/profile/Vaughn-Mangal" aria-label="Dr. Vaughn Mangal: ResearchGate" title="ResearchGate"><img src="profile-icons/researchgate.ico" alt="" width="32" height="32"></a>
-                <a class="profile-link" href="https://www.linkedin.com/in/vaughn-mangal-phd-0bbb2376/" aria-label="Dr. Vaughn Mangal: LinkedIn" title="LinkedIn"><img src="profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://brocku.ca/mathematics-science/chemistry/vaughn-mangal/" aria-label="Dr. Vaughn Mangal: Brock University" title="Brock University"><img src="assets/images/profile-icons/brock-university.png" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://scholar.google.com/citations?user=bie8cH8AAAAJ&amp;hl=en" aria-label="Dr. Vaughn Mangal: Google Scholar" title="Google Scholar"><img src="assets/images/profile-icons/google-scholar.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://www.researchgate.net/profile/Vaughn-Mangal" aria-label="Dr. Vaughn Mangal: ResearchGate" title="ResearchGate"><img src="assets/images/profile-icons/researchgate.ico" alt="" width="32" height="32"></a>
+                <a class="profile-link" href="https://www.linkedin.com/in/vaughn-mangal-phd-0bbb2376/" aria-label="Dr. Vaughn Mangal: LinkedIn" title="LinkedIn"><img src="assets/images/profile-icons/linkedin.ico" alt="" width="32" height="32"></a>
 </div>
             </div>
           </div>

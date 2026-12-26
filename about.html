@@ -36,7 +36,7 @@
     .nav a { text-decoration:none; font-size:.88rem; padding:8px 0; }
     .nav a:hover { text-decoration:underline; }
     .menu-toggle { display:none; border:1px solid var(--line); padding:9px 14px; background:transparent; border-radius:3px; cursor:pointer; }
-    .hero { padding:165px 0 70px; background:linear-gradient(90deg,rgba(247,247,242,.82) 0%,rgba(247,247,242,.72) 55%,rgba(247,247,242,.68) 100%),url('IMG_8168.JPG') center / cover no-repeat; }
+    .hero { padding:165px 0 70px; background:linear-gradient(90deg,rgba(247,247,242,.82) 0%,rgba(247,247,242,.72) 55%,rgba(247,247,242,.68) 100%),url('assets/images/IMG_8168.JPG') center / cover no-repeat; }
     .hero-copy { max-width:760px; padding:20px 0; }
     .hero-copy>p:not(.eyebrow) { color:var(--ink); max-width:460px; font-size:1.08rem; }
     .actions { display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-top:30px; }
@@ -53,9 +53,9 @@
     .section-description { color:var(--muted); max-width:400px; margin-bottom:0; }
     .research-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
     /* Replace each card's image URL independently when the research photos are ready. */
-    .research-card:nth-child(1) { --research-image:url('IMG_8007.jpg'); }
-    .research-card:nth-child(2) { --research-image:url('burn.jpg'); }
-    .research-card:nth-child(3) { --research-image:url('core.jpeg'); }
+    .research-card:nth-child(1) { --research-image:url('assets/images/IMG_8007.jpg'); }
+    .research-card:nth-child(2) { --research-image:url('assets/images/burn.jpg'); }
+    .research-card:nth-child(3) { --research-image:url('assets/images/core.jpeg'); }
     .research-card { display:flex; flex-direction:column; border-top:2px solid var(--blue); padding:28px; border-radius:4px; overflow:hidden; background:linear-gradient(180deg,rgba(247,247,242,.78),rgba(247,247,242,.60)),var(--research-image) center / cover no-repeat; }
     .research-card .text-link { margin-top:auto; }
     .research-card .number { display:block; color:var(--ink); font-size:.8rem; margin-bottom:27px; }
@@ -109,7 +109,7 @@
     @media(max-width:420px) { .brand-name { font-size:.88rem; } .brand-mark { width:42px; height:42px; } .brand { gap:10px; } .menu-toggle { padding:7px 10px; font-size:.85rem; } }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none!important; } }
     .nav a[aria-current="page"] { text-decoration:underline; font-weight:700; }
-    #main { background:linear-gradient(rgba(247,247,242,.72),rgba(247,247,242,.72)),url('about.jpg') center top / cover no-repeat; }
+    #main { background:linear-gradient(rgba(247,247,242,.72),rgba(247,247,242,.72)),url('assets/images/about.jpg') center top / cover no-repeat; }
     .about-hero { background:transparent; }
     #main>.section { background:rgba(247,247,242,.2); }
     .about-hero .hero-copy { max-width:850px; }
@@ -134,15 +134,15 @@
     .nav .nav-dropdown a:hover { background:var(--green); }
     @media(max-width:820px) { .nav-dropdown { right:auto; left:0; } }
   </style>
-  <link rel="stylesheet" href="site-navigation.css">
-  <script src="site-navigation.js"></script>
+  <link rel="stylesheet" href="assets/css/site-navigation.css">
+  <script src="assets/js/site-navigation.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Water and Environment Research Group home">
-        <img class="brand-mark" src="logo.png" alt="" width="56" height="56">
+        <img class="brand-mark" src="assets/images/logo.png" alt="" width="56" height="56">
         <span><span class="brand-name">Water &amp; Environment<br>Research Group</span><span class="brand-affiliation">Brock University</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>

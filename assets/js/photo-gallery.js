@@ -73,7 +73,7 @@ let timer;
 function stepPhoto(step, announce = false) {
   currentPhoto = (currentPhoto + step + photos.length) % photos.length;
   const [filename, description] = photos[currentPhoto];
-  image.src = 'photo_shuffle/' + encodeURIComponent(filename);
+  image.src = 'assets/images/gallery/' + encodeURIComponent(filename);
   image.alt = description;
   count.textContent = `${currentPhoto + 1} / ${photos.length}`;
   if (announce) status.textContent = `Photo ${currentPhoto + 1} of ${photos.length}. ${description}`;

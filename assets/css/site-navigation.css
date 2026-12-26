@@ -77,9 +77,9 @@
 [data-theme="dark"] .join p { color:var(--muted); }
 [data-theme="dark"] .join .button { background:var(--blue); color:var(--paper); }
 [data-theme="dark"] .join .button:hover { background:#b0d5fd; }
-[data-theme="dark"] .hero { background-image:linear-gradient(90deg,rgba(21,23,25,.94),rgba(21,23,25,.79)),url('IMG_8168.JPG'); }
+[data-theme="dark"] .hero { background-image:linear-gradient(90deg,rgba(21,23,25,.94),rgba(21,23,25,.79)),url('../images/IMG_8168.JPG'); }
 [data-theme="dark"] .research-card { background-image:linear-gradient(rgba(21,23,25,.88),rgba(21,23,25,.80)),var(--research-image); }
-[data-theme="dark"] #main:has(.about-contact) { background-image:linear-gradient(rgba(21,23,25,.86),rgba(21,23,25,.86)),url('about.jpg'); }
+[data-theme="dark"] #main:has(.about-contact) { background-image:linear-gradient(rgba(21,23,25,.86),rgba(21,23,25,.86)),url('../images/about.jpg'); }
 [data-theme="dark"] #main:has(.about-contact)>.section { background:rgba(21,23,25,.2); }
 [data-theme="dark"] .about-contact { background:var(--green); }
 [data-theme="dark"] .photo-slot { background:var(--green); border-color:var(--line); }
